@@ -39,6 +39,6 @@ I connected the academic discussion to my professional experience working on a s
 - Ethical communication
 - Application of academic concepts to professional environments
 
-## Reflection
+This assignment helped me understand the importance of balancing AI efficiency with human judgment in professional communication. It also allowed me to connect my sales experience with communication theory and recognize the importance of maintaining authenticity and credibility when using AI tools.
 
 [Add two sentences in your own words explaining what this assignment taught you about responsible AI use and professional communication.]
