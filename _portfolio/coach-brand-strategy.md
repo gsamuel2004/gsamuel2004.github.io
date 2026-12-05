@@ -37,6 +37,6 @@ Our team examined Coach alongside competitors including Michael Kors, Kate Spade
 - Collaborative project development
 - Strategic goal setting
 
-## Reflection
+This project strengthened my understanding of brand positioning, competitive analysis, and developing measurable marketing objectives. Working with an international team in Barcelona also helped me develop my collaboration skills and approach marketing strategies from different cultural perspectives.
 
 [Write two or three sentences about what you learned from developing SMART objectives and collaborating with an international team.]
